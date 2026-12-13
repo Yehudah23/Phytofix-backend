@@ -119,6 +119,10 @@ services:
       - key: SEED_KEY
         sync: false
 
+      # Firebase web API key used to verify Firebase ID tokens. Set in Render dashboard.
+      - key: FIREBASE_WEB_API_KEY
+        sync: false
+
       # Frontend
       - key: VITE_APP_NAME
         value: "${APP_NAME}"

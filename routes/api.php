@@ -21,6 +21,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::post('/register', [AuthController::class, 'register'])->middleware('throttle:5,1');
 Route::post('/login', [AuthController::class, 'login'])->middleware('throttle:5,1');
+Route::post('/auth/google', [AuthController::class, 'googleLogin'])->middleware('throttle:5,1');
 Route::post('/admin-login', [AuthController::class, 'adminLogin'])->middleware('throttle:5,1');
 Route::post('/contact', [ContactMessageController::class, 'store'])->middleware('throttle:5,1');
 Route::get('/products', [ProductController::class, 'index']);
