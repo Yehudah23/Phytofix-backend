@@ -19,6 +19,7 @@ class CatalogDefaultsSeederTest extends TestCase
         $this->assertDatabaseCount('products', 3);
         $this->assertDatabaseCount('team_members', 5);
         $this->assertDatabaseHas('products', ['name' => 'FIX-IT HERBAL CAPSULE']);
+        $this->assertDatabaseHas('products', ['name' => 'PHYTOGOLD TEA', 'price' => 10000]);
         $this->assertDatabaseHas('team_members', ['name' => 'Dr. Cecilia Oluwamodupe']);
 
         $this->seed(CatalogDefaultsSeeder::class);

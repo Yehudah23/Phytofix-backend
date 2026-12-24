@@ -34,7 +34,7 @@ class ProductSeeder extends Seeder
                 'id' => 3,
                 'name' => 'PHYTOGOLD TEA',
                 'type' => 'Botanical infusion · 60 g',
-                'price' => 8500,
+                'price' => 10000,
                 'image' => '/product%203.PNG',
                 'alt' => 'PhytoGold Tea',
                 'description' => 'A scientifically formulated herbal infusion for overall vitality and wellness.',
